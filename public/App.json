@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Dumbbell Set",
+    "price": "$45",
+    "features": [
+      "Adjustable weight system",
+      "Strong iron material",
+      "Comfortable anti-slip grip",
+      "Perfect for strength training"
+    ],
+    "description": "Great equipment for muscle building and home workouts."
+  },
+  {
+    "id": 2,
+    "name": "Treadmill",
+    "price": "$550",
+    "features": [
+      "Large digital display",
+      "Speed control system",
+      "Calorie and distance tracker",
+      "Strong motor for long running"
+    ],
+    "description": "Perfect cardio machine for running and walking exercises."
+  },
+  {
+    "id": 3,
+    "name": "Pull Up Bar",
+    "price": "$20",
+    "features": [
+      "Heavy duty steel construction",
+      "Easy wall installation",
+      "Comfortable foam grip",
+      "Best for upper body workouts"
+    ],
+    "description": "Great for building upper body and back strength."
+  },
+  {
+    "id": 4,
+    "name": "Exercise Bike",
+    "price": "$220",
+    "features": [
+      "Adjustable seat",
+      "Digital calorie tracker",
+      "Smooth pedal system",
+      "Perfect for cardio training"
+    ],
+    "description": "Ideal for indoor cycling and cardio fitness."
+  }
+]
